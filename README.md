@@ -1,10 +1,10 @@
-# agentready
+# Mandate
 
 **A merchant whose entire catalogue is a spreadsheet, made transactable by AI
 buyers — with a gate that refuses a charge nobody authorised, and says why.**
 
 Razorpay Buildathon, Track 1 (merchant side).
-Live: **https://razorpaybuildathon-production.up.railway.app**
+The hosted demo is currently offline; run it locally with the steps below.
 
 ---
 
